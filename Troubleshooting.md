@@ -48,3 +48,20 @@ Checks everything:
 ```bash
 m doctor
 ```
+
+
+## Debug logging
+
+For detailed diagnostics, enable debug mode:
+
+```
+» /debug
+debug mode ON — raw LLM JSON streaming to stderr
+```
+
+Or in REPL mode, redirect to a file:
+```bash
+m chat coder 2>/tmp/agentctl-debug.log
+```
+
+Logs are structured JSON (slog) with timestamps, levels, and context.

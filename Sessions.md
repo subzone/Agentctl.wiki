@@ -23,6 +23,10 @@ Linux: ~/.config/m/sessions/
 
 Autosave rotates — before overwriting, the old session is backed up as `_auto_2026-05-04_14-30-05`. Last 10 backups are kept.
 
+## Graceful shutdown
+
+When you press Ctrl+C or the process receives SIGTERM, the session is automatically saved before exit. No data is lost.
+
 ## Crash recovery
 
 If the app crashes, your session is already saved:
