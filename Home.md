@@ -2,7 +2,7 @@
 
 > The CLI binary is `m` — the product name is **AgentCTL**.
 
-A single-binary CLI for running AI agents defined as Markdown files. 6 providers, 9 tools, zero SDK dependencies.
+A single-binary CLI for running AI agents defined as Markdown files. 6 providers, 9 tools, 32 bundled agents, zero SDK dependencies.
 
 ## Quick Links
 

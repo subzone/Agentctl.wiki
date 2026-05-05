@@ -48,6 +48,20 @@ m --version
 m doctor
 ```
 
+## Bundled agents
+
+All 32 example agents are embedded in the binary. After install:
+
+```bash
+m list              # see all available agents (bundled + user-created)
+m chat devops       # run a bundled agent by name
+m run reviewer "check auth"  # one-shot with a bundled agent
+```
+
+Agents are extracted to `~/.config/m/agents/` (Linux) or `~/Library/Application Support/m/agents/` (macOS) on first use. Edit freely — your changes are never overwritten.
+
+To reset a bundled agent: delete it and run again.
+
 ## Shell completions
 
 ```bash
