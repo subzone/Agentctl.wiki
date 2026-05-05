@@ -11,6 +11,15 @@ brew install subzone/tap/m
 
 Download from [latest release](https://github.com/subzone/Agentctl/releases/latest) and double-click. Installs to `/usr/local/bin/m`.
 
+## Windows
+
+1. Download `m_*_windows_amd64.zip` from [latest release](https://github.com/subzone/Agentctl/releases/latest)
+2. Extract `m.exe`
+3. Move to a folder on your PATH (e.g. `C:\Users\you\bin\`)
+4. Run `m` from PowerShell or Command Prompt
+
+API keys are stored in Windows Credential Manager. The shell tool uses `cmd.exe`.
+
 ## Linux (Debian/Ubuntu)
 
 ```bash

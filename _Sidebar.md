@@ -1,4 +1,4 @@
-**AgentCTL** v0.0.31
+**AgentCTL** v0.0.32
 
 ### Getting Started
 - [[Installation]]
