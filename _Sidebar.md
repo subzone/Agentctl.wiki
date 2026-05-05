@@ -1,4 +1,4 @@
-**AgentCTL** v0.0.30
+**AgentCTL** v0.0.31
 
 ### Getting Started
 - [[Installation]]
@@ -9,6 +9,7 @@
 - [[Defining Agents]]
 - [[Built-in Tools]]
 - [[Slash Commands]]
+- [[PII Guardrails]]
 - [[Themes]]
 
 ### Integrations
