@@ -1,4 +1,4 @@
-**AgentCTL** v0.0.34
+**AgentCTL** v0.0.35
 
 ### Getting Started
 - [[Installation]]
@@ -8,6 +8,8 @@
 ### Usage
 - [[Defining Agents]]
 - [[Built-in Tools]]
+- [[Pipe Mode]]
+- [[File Context]]
 - [[Slash Commands]]
 - [[PII Guardrails]]
 - [[Themes]]
@@ -15,6 +17,7 @@
 ### Integrations
 - [[MCP Integrations]]
 - [[Sessions]]
+- [[Cost Tracking]]
 
 ### Links
 - [📖 Docs Site](https://subzone.github.io/Agentctl/)
